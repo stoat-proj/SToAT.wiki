@@ -1,6 +1,3 @@
-
-# Empirical Evaluation of Dice/IoU in Segmentation
-
 ## Background
 
 The primary aim of segmentation is to label each foreground feature/pixel of an input with a corresponding class. Specifically, for a feature vector or an image, the ground truth segmentation is $\mathbf{Y} \in \{0,1\}^d$, where $Y_j = 1$ indicates that the $j$-th feature/pixel is segmented, and $I(\mathbf{Y}) = \{ j: \mathbf{Y}_j = 1; \text{ for } j = 1, \cdots, d \}$ is the index set of the ground-truth segmentation. Correspondingly, the predicted segmentation is denoted as $\pmb{\delta} = ( \delta_1, \cdots, \delta_d )^\intercal$, where $\delta_j$ represents the predicted segmentation for the $j$-th feature, and $I(\pmb{\delta}) = \{j: \delta_j = 1; \text{ for } j = 1, \cdots, d \}$ is the index set of the segmented features.
