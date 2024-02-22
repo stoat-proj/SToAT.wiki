@@ -33,7 +33,7 @@ Developing basic, fundamental, and practical statistical toolkits comprises vari
 
 ## Application template
 
-Please check the [application template] for the application.
+Please check the [application template](https://github.com/stoat-proj/SToAT/wiki/application-template) for the application.
 
 
 
