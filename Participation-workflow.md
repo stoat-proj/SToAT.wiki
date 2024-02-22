@@ -16,19 +16,22 @@ Developing basic, fundamental, and practical statistical toolkits comprises vari
    - **Submission**: Submit the final application with the project plan and timeline for review.
    - **Approval and Commencement**: Await feedback and the go-ahead to start the project. 
 
-### Prepare RA position
+### Approval
 
-1. **RA Position**: 
+1. **SToAT Member**: 
+   - If the application is approved, the student will receive an invitation email of becoming member of SToAT. Members can see all other members, and can be granted access to repositories. They can also create new teams and repositories. 
+
+2. **RA Position**: 
    - Students will be granted a paid opportunity, such as a RA, at the host institution.
 
 ### Post-Approval and Project Development
 
 1. **Kick-off and Regular Check-ins**:   
-   - **Project Initiation**: Begin work on the project as planned. 
+   - **Project Initiation**: Begin work on the project as planned. We strongly recommend that students create the project repository under SToAT organization to enhance the visibility of the repository and SToAT. However, this is not a mandatory requirement.
    - **Regular Updates**: Provide updates and attend check-ins to discuss progress and challenges. 
-2. **Development, Testing, and Iteration**:   
+2. **Development, Testing, and Iteration**:
    - Focus on the development phase, with regular testing and iterations based on feedback. 
-3. **Final Reviews and Launch**:   
+3. **Final Reviews and Launch**:
    - Conduct final reviews and prepare for the project launch.
 
 ## Application template
