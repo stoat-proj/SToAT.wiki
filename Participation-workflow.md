@@ -1,0 +1,39 @@
+Developing basic, fundamental, and practical statistical toolkits comprises various stages, from conceptualization to release and beyond. Each step in the workflow is geared toward ensuring the toolkit is user-friendly, reliable, and addresses the key statistical needs of its intended audience.
+
+## Workflow
+
+### Application Submission
+
+1. **Initial Exploration**:   
+   - **Research**: Contributors should start by thoroughly reviewing the list of available projects to find those that align with their interests and skills.
+   - **Project Selection**: Identify projects where you believe you can contribute meaningfully. 
+2. **Proposal Development**:   
+   - **Idea Formulation**: Develop a basic project plan outline, including potential features and approaches.
+   - **Related Works**: Search and summarize the related works of the selected project.
+   - **Detailed Timeline Construction**: Create a detailed timeline with milestones and deliverables.
+   - **Drafting a Proposal**: Create a detailed proposal with goals, methodology, and a preliminary timeline.
+3. **Final Application**:
+   - **Submission**: Submit the final application with the project plan and timeline for review.
+   - **Approval and Commencement**: Await feedback and the go-ahead to start the project. 
+
+### Prepare RA position
+
+1. **RA Position**: 
+   - Students will be granted a paid opportunity, such as a RA, at the host institution.
+
+### Post-Approval and Project Development
+
+1. **Kick-off and Regular Check-ins**:   
+   - **Project Initiation**: Begin work on the project as planned. 
+   - **Regular Updates**: Provide updates and attend check-ins to discuss progress and challenges. 
+2. **Development, Testing, and Iteration**:   
+   - Focus on the development phase, with regular testing and iterations based on feedback. 
+3. **Final Reviews and Launch**:   
+   - Conduct final reviews and prepare for the project launch.
+
+## Application template
+
+Please check the [application template] for the application.
+
+
+
