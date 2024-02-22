@@ -12,8 +12,8 @@ Stoat enthusiastically welcomes more PIs to join, providing opportunities for st
 
 1. Draft a Project Proposal. Create a detailed proposal for the Stoat project. The proposal should include the project's background, goal, and the expected results.
 
-2. Send a [Pull Request](https://github.com/stoat-proj/SToAT/pulls) to add your proposal into the proposal table of the stoat `README.md` file.
+2. Send a [Pull Request](https://github.com/stoat-proj/SToAT/pulls) to add your proposal into the proposal table of the stoat [README](https://github.com/stoat-proj/SToAT) file (with detailed markdown documentation in `./md` folder).
 
 3. We will send the invitation email to add you into **stoat** organization.
 
-4. You may add the logo of your affiliation in the "Sponsors" section of [README](https://github.com/stoat-proj/SToAT).
+4. You may add the logo of your affiliation in the "Sponsors" section of [README](https://github.com/stoat-proj/SToAT) file.
