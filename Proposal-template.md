@@ -1,4 +1,4 @@
-# [Project Title]
+# Project Title
 
 > The proposal template is only a reference; the PI and/or students can create logically structured, and well-defined proposal on their own.
 
