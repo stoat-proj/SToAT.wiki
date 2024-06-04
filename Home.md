@@ -8,3 +8,4 @@ Welcome to the central repository of **SToAT** wiki. Here, you will find informa
 ## For potential PIs
 
 - [Become a PI of SToAT](https://github.com/stoat-proj/SToAT/wiki/Become-a-PI-of-SToAT)
+- [Proposal template](https://github.com/stoat-proj/SToAT/wiki/Proposal-template)
